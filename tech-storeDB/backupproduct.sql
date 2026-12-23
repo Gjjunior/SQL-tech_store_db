@@ -1,0 +1,4 @@
+USE tech_store_db;
+
+ALTER TABLE produtos
+ADD COLUMN ativo BOOLEAN DEFAULT TRUE;
